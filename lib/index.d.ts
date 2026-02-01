@@ -19,6 +19,7 @@ declare namespace loader {
   export interface RegistryBedrock extends IndexedData {
     handleStartGame(packet: any): void;
     writeItemStates(): ItemState[];
+    getBlockClass(): any;
     _options?: RegistryOptions;
   }
   
