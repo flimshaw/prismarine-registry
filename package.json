@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "minecraft-data": "^3.70.0",
-    "prismarine-block": "^1.17.1",
+    "prismarine-block": "github:flimshaw/prismarine-block#fix/unknown-block-handling",
     "prismarine-nbt": "^2.0.0"
   }
 }
